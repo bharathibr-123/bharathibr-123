@@ -1,0 +1,62 @@
+<h1 align="center">Hi 👋, I'm Bharathi B R</h1>
+<h3 align="center">A passionate AI/ML developer from India 🇮🇳</h3>
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=bharathibr-123&label=Profile%20views&color=0e75b6&style=flat" alt="bharathibr-123" />
+</p>
+
+- 🌱 I'm currently learning **Machine Learning, Deep Learning & System Design**
+- 👩‍💻 I'm currently working on **[SixthSenseAI](https://github.com/bharathibr-123/SixthSenseAI)**
+- 🎓 CSE student at **ATME College of Engineering, Mysuru** (2024–2028)
+- 💻 All of my projects are available on [GitHub](https://github.com/bharathibr-123?tab=repositories)
+- 🥇 **1st Place**, Mini Hackathon at PRAYAG-2026 (GSSS Institute of Engineering & Technology for Women, Mysuru)
+- 🏆 **Top 5**, BigRock Exchange Vibeathon 2026 · regular hackathon builder
+- 🧩 Solving problems on **LeetCode** and **Codeforces** daily
+- 💬 Ask me about **Python, Java and Artificial Intelligence**
+- 📫 Reach out to me at **YOUR_EMAIL@gmail.com**
+
+### GitHub Stats:
+
+<p align="left">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=bharathibr-123&show_icons=true&hide_border=false&count_private=true" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bharathibr-123&layout=compact" alt="Top languages" />
+</p>
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com/?user=bharathibr-123" alt="GitHub streak" />
+</p>
+
+### Competitive Programming:
+
+<p align="left">
+  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://codeforces.com/profile/YOUR_CODEFORCES_HANDLE"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
+</p>
+
+<p align="left">
+  <img height="180" src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Karma&ext=heatmap" alt="LeetCode stats" />
+</p>
+
+### Languages and Tools:
+
+<p align="left">
+  <img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/css3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/numpy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/tensorflow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/pytorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/opencv-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/vscode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/notion-000000?style=for-the-badge&logo=notion&logoColor=white" />
+</p>
