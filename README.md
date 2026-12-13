@@ -11,17 +11,8 @@
 - 💻 All of my projects are available on [GitHub](https://github.com/bharathibr-123?tab=repositories)
 - 🥇 **1st Place**, Mini Hackathon at PRAYAG-2026 (GSSS Institute of Engineering & Technology for Women, Mysuru)
 - 🏆 **Top 5**, BigRock Exchange Vibeathon 2026 · regular hackathon builder
-- 🧩 Solving problems on **LeetCode** and **Codeforces** daily
+- 🧩 Solving problems on **[LeetCode](https://leetcode.com/u/Bharathi_B_R/)** and **[Codeforces](https://codeforces.com/profile/bharathi2007)** daily
 - 💬 Ask me about **Python, Java and Artificial Intelligence**
-- 📫 Reach out to me at **[bharathibrbharathi123@gmail.com](mailto:bharathibrbharathi123@gmail.com)**
-
-### 🤝 Connect with me:
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/bharathi-b-r-b497a5358/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:bharathibrbharathi123@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/bharathibr-123"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
 
 ### GitHub Stats:
 
@@ -45,72 +36,39 @@
   <img height="180" src="https://leetcard.jacoblin.cool/Bharathi_B_R?theme=dark&font=Karma&ext=heatmap" alt="LeetCode stats" />
 </p>
 
-### 🛠️ Skills
-
-**Languages**
+### Languages and Tools:
 
 <p align="left">
-  <img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
-
-**AI / ML & Data Science**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-6A1B9A?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/numpy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/tensorflow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/pytorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/opencv-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-</p>
-
-**Math for ML**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Probability-00897B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Statistics-3949AB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Linear%20Algebra-C2185B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Calculus-D84315?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Optimization-2E7D32?style=for-the-badge" />
-</p>
-
-**Web Development**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Web%20Development-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  <img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/css3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-</p>
-
-**Databases**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/DBMS-455A64?style=for-the-badge&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/postgresql-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-</p>
-
-**Computer Science Fundamentals**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/DSA-FF6F00?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/System%20Design-5E35B1?style=for-the-badge" />
-</p>
-
-**Tools**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/vscode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/python-3776AB?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/javascript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/html5-E34F26?style=flat&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/css3-1572B6?style=flat&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Web%20Development-0e75b6?style=flat&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/flask-000000?style=flat&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/postgresql-4169E1?style=flat&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/DBMS-455A64?style=flat" />
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-6A1B9A?style=flat&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/numpy-013243?style=flat&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/matplotlib-11557C?style=flat&logo=plotly&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/tensorflow-FF6F00?style=flat&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/pytorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/opencv-5C3EE8?style=flat&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/jupyter-F37626?style=flat&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/DSA-FF6F00?style=flat" />
+  <img src="https://img.shields.io/badge/System%20Design-5E35B1?style=flat" />
+  <img src="https://img.shields.io/badge/Probability-00897B?style=flat" />
+  <img src="https://img.shields.io/badge/Statistics-3949AB?style=flat" />
+  <img src="https://img.shields.io/badge/Linear%20Algebra-C2185B?style=flat" />
+  <img src="https://img.shields.io/badge/Calculus-D84315?style=flat" />
+  <img src="https://img.shields.io/badge/Optimization-2E7D32?style=flat" />
+  <img src="https://img.shields.io/badge/git-F05032?style=flat&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/github-181717?style=flat&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/vscode-007ACC?style=flat&logo=visualstudiocode&logoColor=white" />
 </p>
 
 ---
