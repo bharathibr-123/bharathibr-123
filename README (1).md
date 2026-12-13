@@ -12,7 +12,7 @@
 - 🥇 **1st Place**, Mini Hackathon at PRAYAG-2026 (GSSS Institute of Engineering & Technology for Women, Mysuru)
 - 🏆 **Top 5**, BigRock Exchange Vibeathon 2026 · regular hackathon builder
 - 🧩 Solving problems on **LeetCode** and **Codeforces** daily
-- 💬 Ask me about **Python, Java and Artificial Intelligence**
+- 💬 Ask me about **Python, Artificial Intelligence, and Machine Learning**
 - 📫 Reach out to me at **YOUR_EMAIL@gmail.com**
 
 ### GitHub Stats:
