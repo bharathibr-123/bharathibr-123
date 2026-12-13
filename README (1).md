@@ -68,6 +68,8 @@
   <img src="https://img.shields.io/badge/Probability-00897B?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Statistics-3949AB?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Linear%20Algebra-C2185B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Calculus-D84315?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Optimization-2E7D32?style=for-the-badge" />
 </p>
 
 **Web Development**
@@ -101,4 +103,10 @@
   <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/vscode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+%F0%9F%91%8B;Still+training.+Still+learning.+Still+building.;Let's+turn+ideas+into+intelligence+%F0%9F%A4%96" alt="Typing SVG" />
 </p>
