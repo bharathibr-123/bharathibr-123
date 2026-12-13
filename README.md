@@ -6,14 +6,22 @@
 </p>
 
 - 🌱 I'm currently learning **Machine Learning, Deep Learning & System Design**
-- 👩‍💻 I'm currently working on **[ai-emergency-corridor](https://github.com/bharathibr-123/ai-emergency-corridor)**
+- 👩‍💻 I'm currently working on **[SixthSenseAI](https://github.com/bharathibr-123/SixthSenseAI)**
 - 🎓 CSE student at **ATME College of Engineering, Mysuru** (2024–2028)
 - 💻 All of my projects are available on [GitHub](https://github.com/bharathibr-123?tab=repositories)
 - 🥇 **1st Place**, Mini Hackathon at PRAYAG-2026 (GSSS Institute of Engineering & Technology for Women, Mysuru)
 - 🏆 **Top 5**, BigRock Exchange Vibeathon 2026 · regular hackathon builder
 - 🧩 Solving problems on **LeetCode** and **Codeforces** daily
-- 💬 Ask me about **Python, Artificial Intelligence, and Machine Learning**
-- 📫 Reach out to me at **YOUR_EMAIL@gmail.com**
+- 💬 Ask me about **Python, Java and Artificial Intelligence**
+- 📫 Reach out to me at **[bharathibrbharathi123@gmail.com](mailto:bharathibrbharathi123@gmail.com)**
+
+### 🤝 Connect with me:
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/bharathi-b-r-b497a5358/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:bharathibrbharathi123@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/bharathibr-123"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
 
 ### GitHub Stats:
 
@@ -29,12 +37,12 @@
 ### Competitive Programming:
 
 <p align="left">
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-  <a href="https://codeforces.com/profile/YOUR_CODEFORCES_HANDLE"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/Bharathi_B_R/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://codeforces.com/profile/bharathi2007"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
 </p>
 
 <p align="left">
-  <img height="180" src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Karma&ext=heatmap" alt="LeetCode stats" />
+  <img height="180" src="https://leetcard.jacoblin.cool/Bharathi_B_R?theme=dark&font=Karma&ext=heatmap" alt="LeetCode stats" />
 </p>
 
 ### 🛠️ Skills
