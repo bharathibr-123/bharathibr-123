@@ -6,7 +6,7 @@
 </p>
 
 - 🌱 I'm currently learning **Machine Learning, Deep Learning & System Design**
-- 👩‍💻 I'm currently working on **[AI Emergency Corridor](https://github.com/bharathibr-123/ai-emergency-corridor)**: a green-corridor platform for ambulances with a quantum-assisted signal optimiser (QAOA vs classical)
+- 👩‍💻 I'm currently working on **[AI Emergency Corridor](https://github.com/bharathibr-123/ai-emergency-corridor)** 🚑
 - 🎓 CSE student at **ATME College of Engineering, Mysuru** (2024–2028)
 - 💻 All of my projects are available on [GitHub](https://github.com/bharathibr-123?tab=repositories)
 - 🥇 **1st Place**, Mini Hackathon at PRAYAG-2026 (GSSS Institute of Engineering & Technology for Women, Mysuru)
