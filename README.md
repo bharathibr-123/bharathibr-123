@@ -33,7 +33,8 @@
 </p>
 
 <p align="left">
-  <img height="180" src="https://leetcard.jacoblin.cool/Bharathi_B_R?theme=dark&font=Karma&ext=heatmap" alt="LeetCode stats" />
+  <a href="https://leetcode.com/u/Bharathi_B_R/"><img height="180" src="https://leetcard.jacoblin.cool/Bharathi_B_R?theme=dark&font=Karma&ext=heatmap" alt="LeetCode stats" /></a>
+  <a href="https://codeforces.com/profile/bharathi2007"><img height="180" src="https://codeforces-readme-stats.vercel.app/api/card?username=bharathi2007&theme=dark" alt="Codeforces stats" /></a>
 </p>
 
 ### Languages and Tools:
@@ -41,6 +42,7 @@
 <p align="left">
   <img src="https://img.shields.io/badge/python-3776AB?style=flat&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/R%20Programming-276DC3?style=flat&logo=r&logoColor=white" />
   <img src="https://img.shields.io/badge/javascript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/html5-E34F26?style=flat&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/css3-1572B6?style=flat&logo=css3&logoColor=white" />
@@ -51,6 +53,8 @@
   <img src="https://img.shields.io/badge/postgresql-4169E1?style=flat&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/DBMS-455A64?style=flat" />
   <img src="https://img.shields.io/badge/Artificial%20Intelligence-6A1B9A?style=flat&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-0A9396?style=flat" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-9C27B0?style=flat" />
   <img src="https://img.shields.io/badge/numpy-013243?style=flat&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/matplotlib-11557C?style=flat&logo=plotly&logoColor=white" />
