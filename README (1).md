@@ -6,7 +6,7 @@
 </p>
 
 - 🌱 I'm currently learning **Machine Learning, Deep Learning & System Design**
-- 👩‍💻 I'm currently working on **[SixthSenseAI](https://github.com/bharathibr-123/SixthSenseAI)**
+- 👩‍💻 I'm currently working on **[ai-emergency-corridor](https://github.com/bharathibr-123/ai-emergency-corridor)**
 - 🎓 CSE student at **ATME College of Engineering, Mysuru** (2024–2028)
 - 💻 All of my projects are available on [GitHub](https://github.com/bharathibr-123?tab=repositories)
 - 🥇 **1st Place**, Mini Hackathon at PRAYAG-2026 (GSSS Institute of Engineering & Technology for Women, Mysuru)
