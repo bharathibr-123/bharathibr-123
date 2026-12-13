@@ -77,6 +77,12 @@
 
 ---
 
+---
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+%F0%9F%91%8B;Still+training.+Still+learning.+Still+building.;Let's+turn+ideas+into+intelligence+%F0%9F%A4%96" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=0E75B6&center=true&vCenter=true&width=750&lines=Hackathon+winner.+Problem+solver.+Future+ML+Engineer.;Building+AI+that+saves+time%2C+and+saves+lives+%F0%9F%9A%91;Turning+data+into+decisions%2C+and+ideas+into+products.;Open+to+collaborations+and+big+ideas+%F0%9F%A4%9D;Let's+build+something+that+matters+%F0%9F%9A%80" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:6A1B9A&height=100&section=footer" alt="footer wave" />
 </p>
